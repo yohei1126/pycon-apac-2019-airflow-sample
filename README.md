@@ -1,3 +1,5 @@
+
+
 # pycon-apac-2019-airflow-sample
 Sample code for PyCon APAC 2019
 
@@ -6,7 +8,7 @@ Sample code for PyCon APAC 2019
 * install docker
 * copy `airflow.env.tmp` to `airflow.env`. `airflow.env` is a configuration file for you environment.
 * add AWS IAM user credential to access s3 buckets
-  * Note: replade `your-access-key` and `your-private-key` with keys in your credential
+  * Note: replace `your-access-key` and `your-private-key` with keys in your credential
 * change S3 buckets name based on your environment
 
 ```
